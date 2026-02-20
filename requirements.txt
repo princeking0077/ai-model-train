@@ -1,0 +1,27 @@
+# Core runtime
+pydantic>=2.0
+typer>=0.9
+fastapi>=0.100
+uvicorn>=0.23
+streamlit>=1.30
+
+# Document extraction
+pymupdf>=1.23
+python-docx>=1.0
+striprtf>=0.0.26
+
+# NLP
+spacy>=3.7
+textstat>=0.7
+
+# ML / Training
+torch>=2.0                  # Install CUDA build separately (see README)
+transformers>=4.40
+peft>=0.10
+accelerate>=0.27
+bitsandbytes>=0.43
+trl>=0.8
+datasets>=2.18
+
+# Google Gemini fallback (optional)
+google-generativeai>=0.5
